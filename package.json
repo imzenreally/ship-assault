@@ -1,0 +1,14 @@
+{
+  "name": "ship-assault",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "A 2D asymmetrical shooter where one team assaults a ship and the other defends it.",
+  "dependencies": {},
+  "keywords": ["game", "2d", "shooter", "asymmetrical"],
+  "author": {
+    "name": "Ship Assault Dev Team",
+    "email": "dev@shipassault.game"
+  },
+  "license": "MIT",
+  "scripts": {}
+}
